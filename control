@@ -1,0 +1,9 @@
+Package: com.ngkhoi.26anim.ios12
+Name: 26Anim (iOS 12 Port)
+Version: 1.0.0-12
+Architecture: iphoneos-arm
+Description: Reconstructed iOS 12 compatibility port of 26Anim
+Maintainer: ngkhoi
+Author: ngkhoi
+Section: Tweaks
+Depends: mobilesubstrate
