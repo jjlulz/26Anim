@@ -1,0 +1,7 @@
+{
+    entry = {
+        bundle = "26AnimPrefs";
+        cell = PSLinkCell;
+        label = "26Anim";
+    };
+}
