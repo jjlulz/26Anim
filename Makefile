@@ -8,7 +8,6 @@ TWEAK_NAME = 26Anim
 26Anim_FILES = Tweak.xm
 26Anim_CFLAGS = -fobjc-arc -Wno-deprecated-declarations
 26Anim_FRAMEWORKS = UIKit QuartzCore
-26Anim_PRIVATE_FRAMEWORKS = SpringBoard
 26Anim_LIBRARIES = substrate
 
 include $(THEOS_MAKE_PATH)/tweak.mk
